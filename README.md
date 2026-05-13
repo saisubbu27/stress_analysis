@@ -1,0 +1,2 @@
+STUDENT-STRESS-ANALYSIS-USING-MACHINE-LEARNING
+Built a Student Stress Analysis web application using Machine Learning techniques to predict and analyze student stress levels based on academic and lifestyle factors. Developed with Python, Scikit-learn, Pandas, and Streamlit, featuring real-time stress prediction, interactive UI, stress probability visualization graphs, and detailed analysis results for better understanding of student mental stress patterns.
