@@ -1,0 +1,25 @@
+text,label
+I am feeling very stressed today,1
+Too much work pressure,1
+I feel depressed and tired,1
+I cannot sleep properly,1
+I am worried about exams,1
+Life is difficult right now,1
+I feel nervous all the time,1
+I am mentally exhausted,1
+I feel relaxed and happy,0
+Today is a beautiful day,0
+I am enjoying my work,0
+I feel calm and peaceful,0
+I am very excited today,0
+I love spending time with friends,0
+Everything is going fine,0
+I feel confident and fresh,0
+Workload is making me anxious,1
+I am under pressure,1
+I feel hopeless sometimes,1
+My mind feels heavy,1
+I am happy with my results,0
+I feel energetic today,0
+I am smiling a lot today,0
+I had a peaceful sleep,0
